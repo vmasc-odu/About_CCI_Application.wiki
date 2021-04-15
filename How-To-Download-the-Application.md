@@ -20,5 +20,5 @@ Once opened for the first time you will be prompted with the two pages below. Th
 
 <p float="left">
   <img alt="Picture showing the what to test prompt for the TrustUp application" src="https://user-images.githubusercontent.com/59741125/114907465-14fd0880-9de9-11eb-923e-684a07858d6d.png" width=300 align=middle>
-  <img alt="Picture showing the what to test prompt for the TrustUp application"  src="https://user-images.githubusercontent.com/59741125/114907575-34943100-9de9-11eb-949d-cd1c3d457b78.png" width=300 align=middle>
+  <img alt="Picture showing how a user can share feedback by taking screenshots with your device. Prompted with a "start testing" button to be able to use the TrustUp application.  src="https://user-images.githubusercontent.com/59741125/114907575-34943100-9de9-11eb-949d-cd1c3d457b78.png" width=300 align=middle>
 </p>
