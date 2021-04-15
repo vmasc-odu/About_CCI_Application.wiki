@@ -9,7 +9,7 @@ Link to apple store : https://apps.apple.com/us/app/testflight/id899247664
 Link to application : https://testflight.apple.com/join/QozbzZUE
 
 3. Once you tap the link above it will launch the TestFlight app and prompt you to accept the invitation.
-<img src="https://user-images.githubusercontent.com/59741125/114903786-247a5280-9de5-11eb-8a1c-2e3882cc1d2d.png" width=300 align=middle>
+<img alt="A picture desiring" src="https://user-images.githubusercontent.com/59741125/114903786-247a5280-9de5-11eb-8a1c-2e3882cc1d2d.png" width=300 align=middle>
 
 4. After tapping accept you will be prompted to install our application.
 <img src="https://user-images.githubusercontent.com/59741125/114904311-baae7880-9de5-11eb-95f6-264bd5a0a2cb.png" width=300 align=middle>
