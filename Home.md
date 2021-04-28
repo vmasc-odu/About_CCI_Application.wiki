@@ -1,4 +1,4 @@
-Welcome to the TrustUp Application wiki!
+Welcome to the CCI Application wiki!
 
 Here you will find all the information about our Application.
 
